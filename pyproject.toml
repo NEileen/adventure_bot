@@ -1,0 +1,12 @@
+﻿[project]
+name = "soup-bot"
+version = "0.1.0"
+description = "QQ 群多人文字冒险机器人 -- 通过 DeepSeek API 生成随机冒险故事"
+requires-python = ">=3.11"
+dependencies = [
+    "nonebot2[fastapi]>=2.3.0",
+    "nonebot-adapter-onebot>=2.4.0",
+    "openai>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]
